@@ -10,7 +10,7 @@ What did the media talk about before India's two most recent landmark general el
 
 This project builds a hand-collected corpus of **684 news articles** from *The Economic Times* and applies **Non-Negative Matrix Factorization (NMF)** to find the topics that dominated coverage before the 2014 and 2024 Lok Sabha elections. The topics are checked against the BJP and INC election manifestos and the Wikipedia pages for each election.
 
-It was written as a research paper for the Text and Multimedia Mining course (TxMM 2024–25) at Radboud University. 📄 **[Read the paper (PDF)](Comparative%20Topic%20Modeling%20of%20Indian%20Elections.pdf)**
+It was written as a paper for the Text and Multimedia Mining course (TxMM 2024–25) at Radboud University. 📄 **[Read the paper (PDF)](Comparative%20Topic%20Modeling%20of%20Indian%20Elections.pdf)**
 
 ---
 
@@ -160,7 +160,7 @@ The NLTK resources (`stopwords`, `punkt`, `punkt_tab`, `wordnet`) are downloaded
 .
 ├── 2014.ipynb                                     # EDA, preprocessing, NMF for 2014
 ├── 2024.ipynb                                     # Same pipeline for 2024
-├── Comparative Topic Modeling of Indian Elections.pdf   # Research paper
+├── Comparative Topic Modeling of Indian Elections.pdf   # Paper
 ├── Data/
 │   ├── 2014 Data/                                 # 407 articles (.txt)
 │   └── 2024 Data/                                 # 277 articles (.txt)
