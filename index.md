@@ -179,6 +179,12 @@ The NLTK resources (`stopwords`, `punkt`, `punkt_tab`, `wordnet`) are downloaded
 
 ---
 
+## License
+
+The code and notebooks are released under the [MIT License](LICENSE). The news articles in [`Data/`](Data) are copyrighted by The Economic Times and are **not** covered by this license; they are included for academic, non-commercial research only.
+
+---
+
 ## Author
 
 **Deval Patel**, Radboud University, Nijmegen.
